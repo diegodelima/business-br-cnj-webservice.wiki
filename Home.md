@@ -22,7 +22,7 @@ All interface and docs are from CNJ website itself: http://www.cnj.jus.br/sgt/in
 
 # METHDOS ^
 
-pesquisarItemPublicoWS($tipoTabela, $tipoPesquisa, $valorPesquisa)
+## pesquisarItemPublicoWS($tipoTabela, $tipoPesquisa, $valorPesquisa)
 
 Pesquisa as tabelas públicas de acordo com os parametros passados
 
@@ -30,7 +30,7 @@ Pesquisa as tabelas públicas de acordo com os parametros passados
 
 @return Item[] Array de itens encontrados
 
-getArrayDetalhesItemPublicoWS($seqItem,$tipoItem)
+## getArrayDetalhesItemPublicoWS($seqItem,$tipoItem)
 
 Retorna uma array do objeto preenchido de acordo com o item requisitado
 
@@ -38,35 +38,35 @@ Retorna uma array do objeto preenchido de acordo com o item requisitado
 
 @return Array Array das variaveis do objeto preenchidas
 
-getArrayFilhosItemPublicoWS($seqItem,$tipoItem)
+## getArrayFilhosItemPublicoWS($seqItem,$tipoItem)
 
 Retorna um Array contendo uma lista de Classes/Assuntos
 
 @param int $seqItem -Sequencial do item requisitado(código do item) @param string $tipoItem -Tipo do item(A,M,C) - Assuntos, Movimentos, Classes @return arvoreGenerica[]
 
-getStringPaisItemPublicoWS($seqItem,$tipoItem)
+## getStringPaisItemPublicoWS($seqItem,$tipoItem)
 
 Retorna uma string contendo o encadeamento de pais de um item
 
 @param int $seqItem -Sequencial do item requisitado(código do item) @param string $tipoItem -Tipo do item(A,M,C) - Assuntos, Movimentos, Classes @return string
 
-getComplementoMovimentoWS($codMovimento)
+## getComplementoMovimentoWS($codMovimento)
 
 Retorna uma Array contendo os complementos tabelados
 
 @param int $codMovimento - Sequencial do movimento que se deseja obter os complementos, esse campo pode ser vazio, assim irá trazer todos os complementos cadastrados. @return ComplementoMovimento[]
 
-getDataUltimaVersao()
+## getDataUltimaVersao()
 
 Retorna uma String contendo a data da última versão
 
 @return String
 
-errstr
+## errstr
 
 Returns undef if no error was thrown in the last call, or any true value if an error was thown (normally a string with the error).
 
-cnj_ws_call
+## cnj_ws_call
 
 Makes a plain SOAP call to the end point and returns the data structure. Used internally only - all other methods use this to make the HTTP SOAP requests.
 
